@@ -1,0 +1,16 @@
+body {
+  background-image: url('your-image.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Keeps your text readable over the background image */
+.container {
+  background-color: rgba(255, 255, 255, 0.88);
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
